@@ -21,6 +21,10 @@ instructions to reproduce the results.
 ```text
 causal-inference-toolkit/
 ├── README.md
+├── LICENSE
 └── staggered-did/
     ├── staggered_did.R
-    └── methodological_notes.md
+    ├── methodological_notes.md
+    ├── raw_trends.png
+    ├── event_study.png
+    └── density_plot.png
